@@ -13,9 +13,9 @@
     "image:build:push": "pnpm build:image && pnpm push:image"
   },
   "devDependencies": {
-    "concurrently": "^10.0.7",
-    "oxlint": "^1.93.0",
-    "prettier": "^3.9.10"
+    "concurrently": "^10.1.0",
+    "oxlint": "^1.96.0",
+    "prettier": "^3.10.1"
   },
   "packageManager": "pnpm@12.21.0"
 }
