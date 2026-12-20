@@ -14,8 +14,8 @@
   },
   "devDependencies": {
     "concurrently": "^10.1.0",
-    "oxlint": "^1.96.0",
-    "prettier": "^3.10.1"
+    "oxlint": "^1.98.0",
+    "prettier": "^3.10.3"
   },
   "packageManager": "pnpm@12.21.0"
 }
